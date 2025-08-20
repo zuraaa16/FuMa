@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuesioner FuMa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class = "bg"></div>
+    <div class="form-container">
+    <h2>Kuesioner FuMa ✨</h2>
+    <form id="fumaForm" action="https://script.google.com/macros/s/AKfycbx3rzQnmdS0x9pe0_B3c7ZIOSTxLcFaJqWlPmxVR0JqL4IDE0QgwEUX1lKRTGoSXu1W2w/exec" method="POST">
+        <label for="nama">Nama</label>
+        <input type="text" id="nama" name="nama" required>
+
+        <label for="feedback">Apakah hasil rekomendasi FuMa sesuai?</label>
+        <select id="feedback" name="feedback" required>
+            <option value="Cocok">Cocok ✅</option>
+            <option value="Kurang Cocok">Kurang Cocok ❌</option>
+        </select>
+
+        <label for="skor">Seberapa yakin? (1–5)</label>
+        <input type="number" id="skor" name="skor" min="1" max="5" required>
+
+        <label for="analisa">Analisa FuMa</label>
+        <textarea id="analisa" name="analisa" placeholder="Paste Analisa FuMa di sini..."></textarea>
+
+        <button type="submit">Kirim Jawaban 🚀</button>
+    </form>
+    </div>
+</body>
+</html>
